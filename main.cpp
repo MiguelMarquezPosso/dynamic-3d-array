@@ -40,7 +40,7 @@ int main()
     while( opcion == 's' )
     {
         std::cout << "-----------------------------------------------------------------------------------------------------------------------" << std::endl;
-        std::cout << std::setw(64) << "Taller 5 Punto 2" << std::endl;
+        std::cout << std::setw(64) << "Sistema de Matriz Dinámica 3D" << std::endl;
         std::cout << "-----------------------------------------------------------------------------------------------------------------------" << std::endl;
 
         //Lectura de información
